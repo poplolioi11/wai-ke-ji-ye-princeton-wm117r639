@@ -1,0 +1,39 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "外科集腋（1815 年鵲印堂刊本）轉錄資料 / Wai ke ji ye (1815 Queyintang edition): Transcription Dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-01",
+  "repository-code": "https://github.com/poplolioi11/wai-ke-ji-ye-princeton-wm117r639",
+  "url": "https://github.com/poplolioi11/wai-ke-ji-ye-princeton-wm117r639",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "中國醫學史",
+    "History of Chinese Medicine",
+    "外科",
+    "Surgery",
+    "皮膚病",
+    "Skin diseases",
+    "創傷",
+    "Wounds and injuries",
+    "清代",
+    "Qing dynasty",
+    "醫學圖像",
+    "Medical illustration",
+    "古籍轉錄",
+    "Historical text transcription",
+    "外科集腋",
+    "Wai ke ji ye"
+  ],
+  "doi": "10.5281/zenodo.24722398"
+}
